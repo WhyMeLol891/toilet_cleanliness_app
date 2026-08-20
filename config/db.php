@@ -1,8 +1,8 @@
 <?php
 $host = 'localhost';
-$db   = 'toilet_monitoring';
-$user = 'root';
-$pass = '';
+$db   = 'synergy1_derricklim_toilet_cleanliness';
+$user = 'synergy1_yenping';
+$pass = 'R.zb0ZwEuGZ}*fW2';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$db;charset=utf8mb4", $user, $pass, [
