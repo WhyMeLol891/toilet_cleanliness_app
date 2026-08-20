@@ -17,7 +17,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $_SESSION['role'] = $user['role'];
 
         if ($user['role'] === 'admin') {
-            header("Location: admin/manage_users.php");
+            header("Location: manage_users.php");
         } else {
             header("Location: student_dashboard.php");
         }
